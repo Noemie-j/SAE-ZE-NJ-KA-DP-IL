@@ -1,0 +1,21 @@
+.intro{
+    grid-template-columns: 1fr 27rem;
+}
+
+.guideListe{
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    list-style: none;
+    padding: 0;
+}
+
+.guideListe svg{
+    color: var(--couleur-action);
+}
+
+.guideListe li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
