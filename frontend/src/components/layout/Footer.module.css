@@ -1,0 +1,96 @@
+.footer {
+    background-color: #eef2f3;
+    padding-block: 3rem 1.75rem;
+}
+
+.footerInner {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 2.5rem;
+}
+
+.colonne {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.logoF {
+    font-family: var(--serif, "Lora");
+    font-size: 1.75rem;
+    font-weight: 500;
+    color: #236b9c;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.description {
+    font-size: 0.875rem;
+    color: #24343f;
+    line-height: 1.45;
+    margin: 0;
+}
+
+.sousTitre,
+.adresse {
+    font-size: 0.8125rem;
+    color: #56656f;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.titre {
+    font-weight: 700;
+    font-size: 0.9375rem;
+    color: #24343f;
+    margin: 0;
+}
+
+.ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.lien {
+    font-size: 0.8125rem;
+    color: #236b9c;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.bas {
+    border-top: 1px solid #d3dce0;
+    margin-top: 2.5rem;
+    padding-top: 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 0.75rem;
+    color: #56656f;
+}
+
+.copyright {
+    margin: 0;
+}
+
+.liensBas {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.lienBas {
+    color: #56656f;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
