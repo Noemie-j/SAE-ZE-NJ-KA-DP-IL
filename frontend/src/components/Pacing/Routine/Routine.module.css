@@ -1,0 +1,24 @@
+
+
+.agendas{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.agendas a{
+    gap: 0.5rem;
+}
+
+.num{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background-color: var(--fond-mise-en-avant);
+    font-family: var(--serif);
+    font-size: 1.25rem;
+
+}

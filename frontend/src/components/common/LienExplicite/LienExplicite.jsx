@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Download } from "lucide-react";
 import { Link } from "react-router";
 
 import styles from "./LienExplicite.module.css"
@@ -7,18 +7,24 @@ export function LienExplicite({to, href, pdf=false, variant, children}){
 
     const classes = `${styles.lienFleche} ${styles[variant]}`;
 
+    const contenu = (
+        <>
+            {pdf && <Download />}
+            <span>{children}</span>
+            {!pdf && <ArrowRight />}
+        </>
+    ) 
     if (href){
         return (
             <a href={href} className={classes}>
-                {children}
+                {contenu}
             </a>
         )
     }
 
     return (
         <Link to={to} className={`${styles.lienFleche} ${styles[variant]}`}>
-            <span>{children}</span>
-            <ArrowRight size={16}/>
+            {contenu}
         </Link>
     )
     
