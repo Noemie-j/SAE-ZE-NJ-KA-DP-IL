@@ -1,7 +1,7 @@
 import { BookOpen, Check } from "lucide-react";
 import { Carte } from "../../common/Carte/Carte";
 import Bouton from "../../common/Bouton";
-import { LienAvecFleche } from "../../common/LienAvecFleche/LienAvecFleche";
+import { LienExplicite } from "../../common/LienExplicite/LienExplicite";
 
 import styles from "./PacingIntro.module.css";
 export default function PacingIntro(){
@@ -26,7 +26,7 @@ export default function PacingIntro(){
                     <li><Check/>Ou 4euros de frais d'envoie</li>
                 </ul>
                 <Bouton to="/guide-pacing" type="primaire">Commander le guide(4euros)</Bouton>
-                <LienAvecFleche to="/adherer" variant="collee">Adhérer et le recevoir gratuitement</LienAvecFleche>
+                <LienExplicite to="/adherer" variant="collee">Adhérer et le recevoir gratuitement</LienExplicite>
             </Carte>
 
         </section>

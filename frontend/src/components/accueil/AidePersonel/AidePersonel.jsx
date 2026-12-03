@@ -1,7 +1,7 @@
 import { MapPin, Phone } from "lucide-react";
 import { Carte } from "../../common/Carte/Carte";
 import Bouton from "../../common/Bouton";
-import { LienAvecFleche } from "../../common/LienAvecFleche/LienAvecFleche";
+import { LienExplicite } from "../../common/LienExplicite/LienExplicite";
 
 import styles from "./AidePersonel.module.css"
 
@@ -32,7 +32,7 @@ export default function AidePersonel(){
                             <Phone size={20} />
                             Appeler l'accueil téléphonique
                         </Bouton>
-                        <LienAvecFleche to="/creneau" variant="collee">Voir tous les crénaux</LienAvecFleche>
+                        <LienExplicite to="/creneau" variant="collee">Voir tous les crénaux</LienExplicite>
                     </div>
                 </Carte>
                 
@@ -40,7 +40,7 @@ export default function AidePersonel(){
                     <MapPin size={26} />
                     <h3>Un contact près de chez vous</h3>
                     <p>Nos délégations vous orientent et vous accompagnent.</p>
-                    <LienAvecFleche to="/delegations" variant="collee">Trouver un contact en région</LienAvecFleche>
+                    <LienExplicite to="/delegations" variant="collee">Trouver un contact en région</LienExplicite>
                 </Carte>
             </div>
         </section>

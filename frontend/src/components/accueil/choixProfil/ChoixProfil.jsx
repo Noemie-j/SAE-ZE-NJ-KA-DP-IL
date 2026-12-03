@@ -1,6 +1,6 @@
 import {UserRound,HeartHandshake, Stethoscope} from "lucide-react";
 import { Carte } from "../../common/Carte/Carte";
-import { LienAvecFleche } from "../../common/LienAvecFleche/LienAvecFleche";
+import {LienExplicite } from "../../common/LienExplicite/LienExplicite";
 
 
 const profils = [
@@ -23,7 +23,7 @@ export function ChoixProfil(){
                                     <Icone size={22} className="icone" />
                                     <h3>{profil.titre}</h3>
                                     <p className="texte-doux">{profil.texte}</p>
-                                    <LienAvecFleche to={profil.to}>{profil.lien}</LienAvecFleche>
+                                    <LienExplicite to={profil.to}>{profil.lien}</LienExplicite>
                                 </Carte>
                             </li>
                         )
