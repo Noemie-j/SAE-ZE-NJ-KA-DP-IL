@@ -1,7 +1,7 @@
 import { BookOpenText } from "lucide-react"
 import { actualites } from "../../../data/actualites"
 import { Carte } from "../../common/Carte/Carte"
-import { LienAvecFleche } from "../../common/LienAvecFleche/LienAvecFleche";
+import { LienExplicite } from "../../common/LienExplicite/LienExplicite";
 
 export default function Actualites(){
     return (
@@ -31,7 +31,7 @@ export default function Actualites(){
 
                                     <h3>{article.titre}</h3>
                                     <p>{article.resume}</p>
-                                    <LienAvecFleche>{article.lien}</LienAvecFleche>
+                                    <LienExplicite>{article.lien}</LienExplicite>
                                 </Carte>
                             </li>
                         )
