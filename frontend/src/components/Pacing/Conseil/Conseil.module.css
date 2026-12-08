@@ -1,0 +1,19 @@
+
+
+.conseil{
+    padding-bottom: 3rem;
+}
+
+.encart{
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    padding: 2.5rem;
+    background-color: var(--fond-mise-en-avant);
+    border-radius: 1rem;
+}
+
+.encart > svg {
+  flex-shrink: 0;                
+  
+}
