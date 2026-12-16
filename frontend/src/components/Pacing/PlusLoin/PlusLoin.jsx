@@ -1,4 +1,4 @@
-import { Newspaper, Users } from "lucide-react";
+import { MessageCircle, Newspaper, Users } from "lucide-react";
 import { Carte } from "../../common/Carte/Carte";
 import { LienExplicite } from "../../common/LienExplicite/LienExplicite";
 
@@ -7,11 +7,24 @@ import styles from "./PlusLoin.module.css";
 export default function PlusLoin(){
     return (
         <aside className={`container ${styles.plusLoin}`}>
-            <h2>Pour aller plus loin</h2>
-            <ul className="grille grille-2">
+            <h2>Échanger et être accompagné</h2>
+            <ul className="grille grille-3">
+
                 <li>
                     <Carte>
-                        <h3>
+                        <h3 className="avec-icone">
+                            <Users />
+                            Ateliers en petit groupe
+                        </h3>
+
+                        <p>Réservés aux adhérents, pour pratiquer le pacing avec d’autres malades.</p>
+                        <LienExplicite href="mailto:contact@asso-sfc.org" variant="colle">Nous contacter</LienExplicite>
+                    </Carte>
+                </li>
+
+                <li>
+                    <Carte>
+                        <h3 className="avec-icone">
                             <Newspaper />
                             Le blog pacing de l’ASFC
                         </h3>
@@ -23,8 +36,8 @@ export default function PlusLoin(){
 
                 <li>
                     <Carte>
-                        <h3>
-                            <Users />
+                        <h3 className="avec-icone">
+                            <MessageCircle />
                             Le groupe Air&Go sur le pacing
                         </h3>
 
