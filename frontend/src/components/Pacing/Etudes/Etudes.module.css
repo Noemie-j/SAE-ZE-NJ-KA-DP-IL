@@ -1,0 +1,31 @@
+
+
+.etude{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 1rem;
+    border-bottom: 1px solid var(--bordure);
+    color: var(--couleur-action);
+    text-decoration: none;
+}
+
+.texte{
+    display: flex;
+
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.titre{
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+
+}
+
+.source{
+    font-size: 0.9rem;
+    color: var(--texte-doux);
+}

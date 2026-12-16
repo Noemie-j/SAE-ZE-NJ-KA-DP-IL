@@ -123,3 +123,12 @@ h1, h2, h3{
     letter-spacing: 0.05em;
     text-transform: uppercase;
 }
+
+.liste-simple {
+    display: flex;
+    flex-direction: column;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
