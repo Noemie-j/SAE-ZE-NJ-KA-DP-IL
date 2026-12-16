@@ -2,6 +2,7 @@ import Comprendre from "../components/Pacing/Comprendre/Comprendre";
 import Conseil from "../components/Pacing/Conseil/Conseil";
 import PacingIntro from "../components/Pacing/Intro/PacingIntro";
 import Outils from "../components/Pacing/Outils/Outils";
+import PlusLoin from "../components/Pacing/PlusLoin/PlusLoin";
 import { Routine } from "../components/Pacing/Routine/Routine";
 import Webinaires from "../components/Pacing/Webinaires/Webinaires";
 
@@ -14,6 +15,7 @@ export function Pacing(){
             <Outils/>
             <Routine />
             <Conseil/>
+            <PlusLoin />
         </>
     )
 }
