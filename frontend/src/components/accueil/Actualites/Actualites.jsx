@@ -20,7 +20,7 @@ export default function Actualites(){
                             
                             <li key={article.to}>
                                 <Carte>
-                                    <p>
+                                    <p className="avec-icone">
                                         <Icone size={22} />
                                         {article.categorie}
                                     </p>

@@ -43,11 +43,20 @@ body{
 
 p, ul {
     margin: 0;
+    color: var(--texte-doux);
 }
 
 h1, h2, h3{
     margin: 0;
     color: var(--texte);
+}
+h3{
+    font-weight: 600;
+}
+h2{
+    font-size: 2rem;
+    font-weight: 500;
+    font-family: var(--serif);
 }
 
 .container{
@@ -106,6 +115,23 @@ h1, h2, h3{
     color: var(--texte-sur-action); 
 }
 
+.intro{
+    display: flex;
+    flex-direction: column;
+    gap: 1.125rem;
+}
+
+.intro h1{
+    font-size: 3rem;
+    font-family: var(--serif);
+    font-weight: 500;
+}
+
+.entete{
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
 
 .avec-icone{
     display: flex;
@@ -117,9 +143,24 @@ h1, h2, h3{
     color: var(--couleur-action);
 }
 
+.icone-accent {
+  color: var(--couleur-action);
+  flex-shrink: 0;
+}
+
 .surtitre{
     font-size: 0.8125rem;            
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: 0.05em;
     text-transform: uppercase;
 }
+
+.liste-simple {
+    display: flex;
+    flex-direction: column;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+

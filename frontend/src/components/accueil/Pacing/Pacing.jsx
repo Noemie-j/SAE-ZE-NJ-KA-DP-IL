@@ -21,7 +21,7 @@ export default function Pacing(){
 
                 <Carte>
                     
-                    <p>
+                    <p className="avec-icone">
                         <BookOpen />
                         DE PATIENTS À PATIENTS
                     </p>

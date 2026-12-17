@@ -7,7 +7,7 @@ import styles from "./PacingIntro.module.css";
 export default function PacingIntro(){
     return (
         <section className={`container section ${styles.intro}`}>
-            <div>
+            <div className="intro">
                 <p className="surtitre">VIVRE AU QUOTIDIEN</p>
                 <h1>Le pacing : mieux vivre avec une énergie limitée.</h1>
 
@@ -23,9 +23,9 @@ export default function PacingIntro(){
                 <p>Conçu par des malades pour les malades, pour apprendre les bases.Version papier uniquement.</p>
                 <ul className={styles.guideListe}>
                     <li><Check/>Offert à tout nouvel adhérent</li>
-                    <li><Check/>Ou 4euros de frais d'envoie</li>
+                    <li><Check/>Ou 4€ de frais d'envoie</li>
                 </ul>
-                <Bouton to="/guide-pacing" type="primaire">Commander le guide(4euros)</Bouton>
+                <Bouton to="/guide-pacing" type="primaire">Commander le guide(4€)</Bouton>
                 <LienExplicite to="/adherer" variant="collee">Adhérer et le recevoir gratuitement</LienExplicite>
             </Carte>
 
