@@ -12,8 +12,10 @@ export default function AidePersonel(){
             <div className={styles.solutions}>
                 <Carte variant="mise-en-avant">
                     <div className={styles.entete}>
-                        <Phone size={26}></Phone>
-                        <h3>Une écoute par des benevoles</h3>
+                        <h3 className="avec-icone">
+                            <Phone size={26}></Phone> 
+                            Une écoute par des benevoles
+                        </h3>
                     </div>
 
                     <div className={styles.contact}>
@@ -37,7 +39,7 @@ export default function AidePersonel(){
                 </Carte>
                 
                 <Carte>
-                    <MapPin size={26} />
+                    <MapPin className="icone-accent" size={26} />
                     <h3>Un contact près de chez vous</h3>
                     <p>Nos délégations vous orientent et vous accompagnent.</p>
                     <LienExplicite to="/delegations" variant="collee">Trouver un contact en région</LienExplicite>

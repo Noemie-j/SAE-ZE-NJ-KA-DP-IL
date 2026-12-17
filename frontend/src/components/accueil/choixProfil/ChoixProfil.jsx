@@ -11,7 +11,7 @@ const profils = [
 ]
 export function ChoixProfil(){
     return (
-        <section>
+        <section className="intro">
             <h2 className="titre-profil">Par ou vous voulez commencer?</h2>
             <ul className="grille grille-3">
                 {
@@ -20,7 +20,7 @@ export function ChoixProfil(){
                         return (
                             <li key={profil.to}>
                                 <Carte>
-                                    <Icone size={22} className="icone" />
+                                    <Icone size={30} className="icone-accent" />
                                     <h3>{profil.titre}</h3>
                                     <p className="texte-doux">{profil.texte}</p>
                                     <LienExplicite to={profil.to}>{profil.lien}</LienExplicite>

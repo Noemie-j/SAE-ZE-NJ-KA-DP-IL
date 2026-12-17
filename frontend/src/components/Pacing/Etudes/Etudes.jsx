@@ -5,7 +5,7 @@ import styles from "./Etudes.module.css";
 export default function Etudes(){
     return (
             <section className="container section">
-            <div>
+            <div className="entete">
                 <h2>Ce que disent les études</h2>
                 <p>Publications scientifiques récentes sur les effets du pacing (en anglais).</p>
             </div>

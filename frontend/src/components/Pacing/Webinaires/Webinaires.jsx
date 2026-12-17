@@ -6,7 +6,7 @@ import { LienExplicite } from "../../common/LienExplicite/LienExplicite";
 export default function Webinaires(){
     return (
         <section className="container section">
-            <div>
+            <div className="entete">
                 <h2>Webinaires et médias</h2>
                 <p>Des replays pour découvrir le pacing à votre rythme, en vidéo ou en audio.</p>
             </div>

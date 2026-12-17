@@ -14,11 +14,11 @@ export function Pacing(){
             <PacingIntro />
             <Comprendre />
             <Webinaires />
-            <Etudes />
             <Evaluer />
-            <Outils/>
+            <Etudes />
+            {/* <Outils/>
             <Routine />
-            <Conseil/>
+            <Conseil/> */}
             <PlusLoin />
         </>
     )

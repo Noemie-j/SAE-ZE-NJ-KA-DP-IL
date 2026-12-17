@@ -2,7 +2,7 @@ import styles from "./Hero.module.css"
 export function Hero(){
     return (
         <section className={styles.hero}>
-            <div>
+            <div className="intro">
                 <p className="surtitre">EM/SFC ET COVID LONG</p>
                 <h1>Vous n'avez pas à faire ce chemin seul.</h1>
             </div>
